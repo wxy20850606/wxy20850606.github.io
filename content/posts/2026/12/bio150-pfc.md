@@ -28,7 +28,7 @@ cover:
     alt: ""
     relative: false
 ---
-These notes are based on Stanford's Biology 150: Human Behavioral Biology（《人類行為生物學》）, combined with my own understanding.
+These notes are based on Stanford's Biology 150: Human Behavioral Biology（《人類行為生物學》）by Prof. Robert Sapolsky, combined with my own understanding.
 
 # What Is the PFC?
 
