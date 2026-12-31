@@ -234,9 +234,13 @@ Explicit learning is deliberately executed by the dlPFC. Like learning an RDL, t
 This shift spans five domains:
 
 • Motor: Step-by-step RDL or snatch → muscle memory.
+
 • Language: Memorizing vocabulary and grammar → intuitive speaking.
+
 • Cognition & Emotion: Deliberate dlPFC reappraisal → automatic calm.
+
 • Habits & Inhibition: White-knuckling sugar and early bedtimes → effortless rhythm.
+
 • Identity: Trying to act disciplined → "This is simply who I am" wired into the vmPFC.
 
 ## Automaticity (Automating the Brake)
