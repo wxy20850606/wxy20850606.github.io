@@ -9,7 +9,7 @@ categories: # 没有分类界面可以不填写
 - 
 tags: # 标签
 - 
-description: ""
+description: "Comprehensive notes on Stanford's Bio 150 (Prof. Robert Sapolsky): How the prefrontal cortex (dlPFC & vmPFC) inhibits noise, defines value, and couples with VTA dopamine to overcome metabolic effort costs."
 weight:
 slug: ""
 draft: false # 是否为草稿
