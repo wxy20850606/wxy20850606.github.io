@@ -39,9 +39,11 @@ The main role of the prefrontal cortex (PFC) is **"doing the harder thing when i
 Rather than generating basic urges itself, the PFC acts as a brake on older subcortical systems (like the amygdala and limbic system) to override immediate impulses, fear, or short-term rewards.
 
 2. Defining "The Right Thing"
+
 What counts as "the right thing" is not fixed by biology alone—the vmPFC constantly evaluates context by integrating human needs, social rules, language, past experiences, and crystallized wisdom stored in the neocortex from books and aging.
 
 3. Doing the Harder Thing
+
 Knowing the right thing is not enough; the dlPFC inhibite other distractions and communicates with the **dopamine system and basal ganglia** to gate motor circuits, translating abstract intention into actual physical execution.
 
 # Why Did Humans Evolve the Largest PFC?
@@ -168,9 +170,11 @@ Our intuition is often way ahead of the **dlPFC's** calculation. The more experi
 Based on this implicit learning, our body can sense the right decision across two timeframes:
 
 1. Gut feeling about the present
+
 Reading subtle bodily cues—like heartbeat, body language, and breathing—to make rapid decisions in the moment.
 
 2. Gut feeling about the future 
+
 The **vmPFC** runs "feel experiments" on complex decisions by generating emotional memories of the future, allowing your body to feel the consequences in advance. 
 
 For example, when an unexpected message after a 10-month block triggered strong emotions, my **vmPFC** simulated how reacting versus truly understanding the root cause would feel down the road. Guided by that gut feeling, I decided to study neuroscience and Bio150 to figure out the biological mechanism—and that intuition turned out to be completely right.
@@ -198,6 +202,7 @@ Compared with other primates, humans experience vastly different tiers of pleasu
 Every pleasure has a price tag, which is dopamine reset and **habituation**.
 
 ### Human Feedback Loop
+
 Unlike other primates whose dlPFC talks directly to the VTA, humans have **nested feedback loops** to send inhibitory signals and reset the dopamine baseline.
 
 * **Other Primates:** 
@@ -212,9 +217,13 @@ For example, when switching from watching Shorts to writing, the **dlPFC** first
 
 ### The Seesaw Effect 
 
-1. **Pleasure First, Pain Later:** Leads to habituation, chronic boredom, and never feeling truly satiated.
+1. Pleasure First, Pain Later
 
-2. **Pain First, Pleasure Later:** Choosing effort first (writing, training, taking challenges) engages the **vmPFC** to value long-term effort. The **VTA** then recognizes this value as a reward and releases dopamine as the drive to spend effort and ATP. 
+Leads to habituation, chronic boredom, and never feeling truly satiated.
+
+2. Pain First, Pleasure Later 
+
+Choosing effort first (writing, training, taking challenges) engages the **vmPFC** to value long-term effort. The **VTA** then recognizes this value as a reward and releases dopamine as the drive to spend effort and ATP. 
 
 This avoids boredom, prevents habituation (due to slow pacing and uncertain rewards rather than rapid spikes), and often leads to deep pleasure at last.
 
@@ -223,6 +232,7 @@ This avoids boredom, prevents habituation (due to slow pacing and uncertain rewa
 Explicit learning is deliberately executed by the dlPFC. Like learning an RDL, the PFC must initially guide every step and inhibit wrong patterns. With repetition and thick myelination, the circuit compiles into effortless implicit learning.
 
 This shift spans five domains:
+
 • Motor: Step-by-step RDL or snatch → muscle memory.
 • Language: Memorizing vocabulary and grammar → intuitive speaking.
 • Cognition & Emotion: Deliberate dlPFC reappraisal → automatic calm.
@@ -236,9 +246,11 @@ Through repetition, inhibitory control shifts from the energy-hungry dlPFC to su
 For example, practicing inhibition across the stock market, a suffocating marriage, and subtracting noise (news, over-shopping, sugar, scrolling) strengthened my overall dlPFC brake—most of these boundaries now run on autopilot.
 
 Among all five domains, identity change is the most fundamental and takes the longest. Unlike a single motor skill, it spans a distributed network (vmPFC, hippocampus, amygdala, and DMN) to rewrite the brain's entire predictive model.
+
 In 2021, after reading Atomic Habits, I decided to become a healthy lifelong learner. By 2026, that deliberate dlPFC effort finally compiled into my automatic vmPFC default.
 
-## System Defense Protocols (Protecting the dlPFC)
+## Protecting the dlPFC
+
 Since the dlPFC is easily hijacked by subcortical structures, relying purely on willpower will fail. You must protect it externally and metabolically:
 
 1. Environment Selection (Remove the Trigger)
