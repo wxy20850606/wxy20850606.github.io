@@ -42,6 +42,10 @@ cover:
 趁著這股精神，順便和AI整理下我未來10年學習的清單。
 這也是給我自己一個任務。
 
+2026/12/15 更新：
+
+這個清單適時更新中，只是興趣清單，不是任務清單。
+
 ---
 # 💻 模組一：資訊與編譯 (Information & Compilation Architecture)
 > **系統規格簡介：** 負責解構虛擬世界與大腦心智如何進行高階代碼打包、資料流轉與狀態儲存。
@@ -50,7 +54,7 @@ cover:
     *   **核心功能：** 計算機科學的第一性原理啟動盤，從二進位、C 語言記憶體指標到高階抽象，徹底打通軟體背後的底層執行邏輯。
 *   [x] **UC Berkeley CS61A: Structure and Interpretation of Computer Programs** *(✅ Completed Pre-2025)*
     *   **核心功能：** 抽象思維與控制複雜度的最高心法，透過高階函數、遞迴與解釋器設計，看穿「程式即資料、資料即程式」的編譯本質。
-*   [ ] **UC Berkeley CS61B: Data Structures and Algorithms** *(🟡 Completed except graph theory Pre-2025)*
+*   [ ] **UC Berkeley CS61B: Data Structures and Algorithms** *([gitlet project](https://everydaydiva.blog/posts/history/2023-06-15-gitlet-design-document/)，🟡 Completed except graph theory Pre-2025)*
     *   **核心功能：** 資訊儲存與檢索的時空複雜度優化手冊，從樹、雜湊表到圖論（DAG），為大規模資料流建立高速運作的記憶體骨架。
 *   [ ] **Nand2Tetris: From Nand to Tetris (Building a Modern Computer from First Principles)** *(🟡 Hardware Part Completed — Part 1 Pre-2025)*
     *   **核心功能：** 矽基硬體的創世手冊，從最基礎的 NAND 邏輯閘開始，親手焊接出 ALU、CPU 與組合語言介面，徹底消滅硬體底層的黑盒子（待解鎖 Part 2：虛擬機、編譯器與作業系統）。
@@ -63,6 +67,12 @@ cover:
 
 *   **HarvardX GSE1x: 兒童早期發展的生化與神經科學 (Science of Early Childhood Development)**
     *   **核心功能：** 碳基晶片的初始化規格書，揭示童年環境如何透過表觀遺傳學在 DNA 原始碼上留下永久的設定檔標籤。
+
+- **MIT 7.03: Genetics（遺傳學）**
+    - **核心功能：** 碳基生命系統的「原始碼與動態編譯器」（直接銜接 GSE1x），從分子層級解構 DNA 四進位編碼如何透過轉錄因子（Transcription Factors）進行條件判斷與蛋白質表達，看穿先天硬體規格與後天環境調控的底層接口。
+
+- **MIT 24.900: Introduction to Linguistics（語言學導論）**
+    - **核心功能：** 人類自然語言的「通用語法編譯器」（直接連動模組七義大利語），從音韻、構詞到遞迴句法樹（Syntax Tree），逆向工程大腦如何將高維抽象思維壓縮並編譯成線性聲波封包。
 
 ---
 
@@ -83,6 +93,9 @@ cover:
 
 *   **Computational Cognitive Neuroscience (CCN — 計算認知神經科學)**
     *   **核心功能：** 碳基大腦與矽基 AI 的「高階認知編譯器」，將微觀的神經突觸電路（如 k-WTA 贏者通吃與預測編碼）抽象為可計算的數學模型，直接對接現代深度學習的注意力機制（Attention）、工作記憶快取與前額葉執行控制系統。
+
+- **Cambridge: Information Theory, Inference, and Learning Algorithms — By David MacKay（資訊理論、推論與學習演算法）**
+    - **核心功能：** 充滿熱噪點環境下的「高保真通信協議」，用夏農資訊熵（Shannon Entropy）與通道編碼理論，無縫打通物理熱力學、神經元相對訊號編碼（MCB80x）與機器學習推論的底層極限。
 
 ---
 
@@ -114,6 +127,10 @@ cover:
 
 *   **Yale ECON 252: Financial Markets — By Robert Shiller**
     *   **核心功能：** 現代文明最龐大的資本與風險配置引擎，從行為金融學與制度設計底層，解構金融市場如何在人類群體非理性與心理噪點中，完成動態定價與跨時空資源調度。
+
+    - **MIT 14.01: Principles of Microeconomics（個體經濟學原理）**
+    - **核心功能：** 單一理性節點的「稀缺資源調度演算法」（為賽局理論 ECON 159 與金融市場 ECON 252 補齊微觀基石），透過邊際效用最大化與機會成本函數，精算個體在有限時間與能量約束下的最優決策邊界。
+
 ---
 
 # 🛠️ 模組五：實體工程與優化 (Physical Implementation & Engineering)
@@ -163,7 +180,11 @@ cover:
 *   [ ] **《傳習錄》— 王陽明（陽明心學）**
     *   **核心功能：** 「接收端絕對主權」與「知行合一」的東方內核原始碼，將外部世界還原為中性的物理訊號流，把定義意義、校準認知框架與身體力行的主導權 100% 收歸本心。
 
-    - 🏛 模組七：感官美學與人文介面 (Aesthetics, Language & Humanistic Interface)
+* **Harvard STAT 110: Probability — By Joe Blitzstein（機率論）**
+    - **核心功能：** 不確定性宇宙的「貝葉斯狀態更新內核」，透過條件機率、隨機變數與馬可夫鏈（Markov Chains），為計算認知神經科學（CCN）的預測編碼（Predictive Coding）與金融市場定價提供最底層的數學直覺。
+- **MIT 18.650: Fundamentals of Statistics（數理統計基礎）**
+    - **核心功能：** 從高維雜訊中提取真實信號的「逆向工程校準儀」，透過最大概似估計（MLE）、假設檢定與主成分分析（PCA），量化每一次觀察的預測誤差（RPE），防止大腦陷入過度擬合（Overfitting）的認知偏誤。
+
 
 
 # 🏛 模組七：感官美學與人文介面 (Aesthetics, Language & Humanistic Interface)
