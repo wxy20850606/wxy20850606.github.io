@@ -84,7 +84,7 @@ The dlPFC follows a **"Last In, First Out"** rule:
 
 It is among the earliest regions to show functional decline in old age.
 
-3. High metabolic cost:
+3. High metabolic cost
 
 Because its long-range networks burn high amounts of energy (ATP), sustained cognitive control is highly sensitive to daily metabolic and neurochemical fatigue—which is why tackling your hardest tasks in the first hour of the morning works far better than relying on a depleted dlPFC in the evening.
 
@@ -138,16 +138,22 @@ While I used that dopamine as drive, I still paid the metabolic price of inhibit
 
 ## Identity Integration (Will or Grace)
 
-When a principle is internalized into your **vmPFC self-schema** (*"This is simply who I am"*), competing options are pruned from the decision tree—so the **dACC** never sounds a conflict alarm and the **dlPFC** never needs to boot up and burn ATP.
+**Will** is about high-cost **dlPFC** calculation and inhibition; **grace** is simply *"who I am."*
+
+When a principle is internalized into your **vmPFC self-schema**, competing options are pruned from the decision tree—so the **dACC** seldom sounds a conflict alarm and the **dlPFC** usually doesn't need to do the calculation.
+
+However, making the decision is one thing; taking the action is another.
 
 ## Evaluate Mistakes as Improvement (Guilt vs. Shame)
 
 When evaluating mistakes against what is "right," the brain separates objective error-correction from social punishment:
 
 1. Guilt (Fact)
+
 Guilt focuses on a specific action and objective facts (*"I did something wrong"*). 
 
 2. Shame (Culture & Identity Attack)
+
 Shame shifts the focus from behavior to global self-worth (*"I am a bad person"*). 
 
 For example, developing feelings for someone outside of a marriage can trigger deep shame (*"I am not a good wife"*). Yet, looked at objectively, it can also be an alarm signaling that *"this marriage is not what I want,"* or simply a fact that *"I did something wrong in the marriage."*
@@ -247,11 +253,11 @@ This shift spans five domains:
 
 Through repetition, inhibitory control shifts from the energy-hungry dlPFC to subcortical habit loops (dorsolateral striatum), turning effortful work into a low-ATP reflex.
 
-For example, practicing inhibition across the stock market, a suffocating marriage, and subtracting noise (news, over-shopping, sugar, scrolling) strengthened my overall dlPFC brake—most of these boundaries now run on autopilot.
+For example, practicing inhibition across the stock market, a suffocating marriage, and subtracting noise (news, over-shopping, sugar, scrolling) strengthened my overall dlPFC brake—these boundaries now run on autopilot most of the time.
 
-Among all five domains, identity change is the most fundamental and takes the longest. Unlike a single motor skill, it spans a distributed network (vmPFC, hippocampus, amygdala, and DMN) to rewrite the brain's entire predictive model.
+Among all five domains, identity change is the most fundamental and takes the longest. Unlike a single motor skill, it spans a distributed network (vmPFC, hippocampus, amygdala, and DMN), shaping future drive and prediction errors.
 
-In 2021, after reading Atomic Habits, I decided to become a healthy lifelong learner. By 2026, that deliberate dlPFC effort finally compiled into my automatic vmPFC default.
+Even so, it remains a gradual amendment to an existing schema, constantly tested as situations and environments change. For example, in 2021, after reading *Atomic Habits*, I decided to become a lifelong learner. By 2026, that deliberate dlPFC effort finally became my main identity—though it still goes off track from time to time.
 
 ## Protecting the dlPFC
 
