@@ -223,6 +223,8 @@ Unlike other primates whose dlPFC talks directly to the VTA, humans have **neste
   * `vmPFC → NAc & VTA`
   * `dlPFC → vmPFC, NAc, VTA`
 
+![](/images/2026/human-dopomine-loop.png)
+
 For example, when switching from watching Shorts to writing, the **dlPFC** first talks to the **vmPFC** to assign long-term value to writing. Next, it signals the **NAc** to inhibit the urge to reach for the iPhone. Finally, **vmPFC** regulate the **VTA** to reset the dopamine baseline and supply steady tonic dopamine for deep work.
 
 ### The Seesaw Effect 
