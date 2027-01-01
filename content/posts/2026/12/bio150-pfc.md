@@ -274,7 +274,7 @@ Designing your environment to eliminate external cues in advance prevents the **
 
 2. Healthy Lifestyle (Power Management)
 
-Prioritizing sleep, nutrition, and exercise maintains steady **tonic dopamine** and **ATP** levels. This keeps the **basal ganglia's "Go" gate** ready to open and prevents stress-induced dlPFC shutdown.
+Prioritizing sleep, nutrition, exercise, and optimal body fat ensures a steady ATP supply and maintains stable tonic dopamine levels. This keeps the basal ganglia's "Go" gate ready to open and prevents stress-induced dlPFC shutdown.
 
 # Sum up
 
