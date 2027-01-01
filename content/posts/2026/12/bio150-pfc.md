@@ -242,6 +242,8 @@ This avoids boredom, prevents habituation (due to slow pacing and uncertain rewa
 >Opponent-Process Theory (Dopamine Nation):
 >To maintain homeostasis against the stress and discomfort of a hard task, the brain releases endogenous pleasure neuromodulators (such as dopamine and endorphins) to counterbalance the strain. Because of a physiological time lag, when the task stops, the discomfort drops to zero immediately. So we feel a sense of clean, deep pleasure after a hard task partly because those calming, rewarding neuromodulators still remain active.
 
+To sum up, doing hard things intentionally guides the vmPFC to signal the VTA to release tonic dopamine, creates a sense of pleasure afterward through the body's homeostasis mechanism and its time lag, and ultimately builds a sense of self-agency that releases endorphins and raises your baseline tonic dopamine level.
+
 ## Explicit vs. Implicit Learning
 
 Explicit learning is deliberately executed by the dlPFC. Like learning an RDL, the PFC must initially guide every step and inhibit wrong patterns. With repetition and thick myelination, the circuit compiles into effortless implicit learning.
