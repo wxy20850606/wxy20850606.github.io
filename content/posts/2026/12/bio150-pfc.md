@@ -144,6 +144,10 @@ When a principle is internalized into your **vmPFC self-schema**, competing opti
 
 However, making the decision is one thing; taking the action is another.
 
+Identity change is the most fundamental and takes the longest. Unlike a single motor skill, it spans a distributed network (vmPFC, hippocampus, amygdala, and DMN), shaping future drive and prediction errors.
+
+Even so, it remains a gradual amendment to an existing schema, constantly tested as situations and environments change. For example, in 2021, after reading *Atomic Habits*, I decided to become a lifelong learner. By 2026, that deliberate dlPFC effort finally became my main identity—though it still goes off track from time to time.
+
 ## Evaluate Mistakes as Improvement (Guilt vs. Shame)
 
 When evaluating mistakes against what is "right," the brain separates objective error-correction from social punishment:
@@ -229,9 +233,12 @@ Leads to habituation, chronic boredom, and never feeling truly satiated.
 
 2. Pain First, Pleasure Later 
 
-Choosing effort first (writing, training, taking challenges) engages the **vmPFC** to value long-term effort. The **VTA** then recognizes this value as a reward and releases dopamine as the drive to spend effort and ATP. 
+Choosing effort first (writing, training, taking challenges) engages the **vmPFC** to value long-term effort. The **VTA** then recognizes this value as a reward and releases tonic dopamine as the drive to spend effort and ATP. 
 
-This avoids boredom, prevents habituation (due to slow pacing and uncertain rewards rather than rapid spikes), and often leads to deep pleasure at last.
+This avoids boredom, prevents habituation (due to slow pacing and uncertain rewards rather than rapid spikes), and often leads to deep pleasure at last because because our body's homeostatic response rewards the effort once the strain ends:
+
+>Opponent-Process Theory (Dopamine Nation):
+>To maintain homeostasis against the stress and discomfort of a hard task, the brain releases endogenous pleasure neuromodulators (such as dopamine and endorphins) to counterbalance the strain. Because of a physiological time lag, when the task stops, the discomfort drops to zero immediately. So we feel a sense of clean, deep pleasure after a hard task partly because those calming, rewarding neuromodulators still remain active.
 
 ## Explicit vs. Implicit Learning
 
@@ -247,17 +254,11 @@ This shift spans five domains:
 
 • Habits & Inhibition: White-knuckling sugar and early bedtimes → effortless rhythm.
 
-• Identity: Trying to act disciplined → "This is simply who I am" wired into the vmPFC.
-
 ## Automaticity (Automating the Brake)
 
 Through repetition, inhibitory control shifts from the energy-hungry dlPFC to subcortical habit loops (dorsolateral striatum), turning effortful work into a low-ATP reflex.
 
 For example, practicing inhibition across the stock market, a suffocating marriage, and subtracting noise (news, over-shopping, sugar, scrolling) strengthened my overall dlPFC brake—these boundaries now run on autopilot most of the time.
-
-Among all five domains, identity change is the most fundamental and takes the longest. Unlike a single motor skill, it spans a distributed network (vmPFC, hippocampus, amygdala, and DMN), shaping future drive and prediction errors.
-
-Even so, it remains a gradual amendment to an existing schema, constantly tested as situations and environments change. For example, in 2021, after reading *Atomic Habits*, I decided to become a lifelong learner. By 2026, that deliberate dlPFC effort finally became my main identity—though it still goes off track from time to time.
 
 ## Protecting the dlPFC
 
